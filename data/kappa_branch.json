@@ -1,0 +1,21 @@
+{
+  "script": "07_kappa_branch.py",
+  "git_commit": "41016842e27ca544f35ecc021ec959821746bbe2",
+  "timestamp_utc": "2026-12-04T01:52:18Z",
+  "python_version": "3.13.18",
+  "numpy_version": "2.5.3",
+  "scipy_version": "1.18.1",
+  "parameters": {
+    "L": 22.0,
+    "N": 320,
+    "A": 1.0,
+    "sigma": -1.0,
+    "omega_0": -0.5,
+    "domega_max": 0.01,
+    "im_threshold": 0.0001,
+    "profile": "wadati_gaussian",
+    "chi0_gauge": "H18 real ray, H13(ii) norm, continuity transport",
+    "n_u_mode_set": "enclosed: gap disk + localised modes above 3/(2L)",
+    "symmetry_mode_set": "gap disk |lambda| < 0.999|omega| only"
+  }
+}

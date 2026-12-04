@@ -1,0 +1,41 @@
+{
+  "script": "08_kappa_local_bifurcation.py",
+  "git_commit": "41016842e27ca544f35ecc021ec959821746bbe2",
+  "timestamp_utc": "2026-12-04T01:53:20Z",
+  "python_version": "3.13.18",
+  "numpy_version": "2.5.3",
+  "scipy_version": "1.18.1",
+  "parameters": {
+    "grids": [
+      [
+        20.0,
+        240
+      ],
+      [
+        22.0,
+        260
+      ],
+      [
+        22.0,
+        320
+      ],
+      [
+        26.0,
+        384
+      ]
+    ],
+    "A": 1.0,
+    "sigma": -1.0,
+    "omega_0": -0.5,
+    "bracket": [
+      -0.265,
+      -0.255
+    ],
+    "fd_step": 0.002,
+    "contour_radius": 0.1,
+    "beyn_seed": 0,
+    "beyn_quadrature_points": 48,
+    "beyn_probe_columns": 8,
+    "profile": "wadati_gaussian"
+  }
+}
